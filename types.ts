@@ -7,6 +7,12 @@ export enum GameState {
   BOSS_INTRO = 'BOSS_INTRO'
 }
 
+export enum Modality {
+  TEXT = 'TEXT',
+  IMAGE = 'IMAGE',
+  AUDIO = 'AUDIO'
+}
+
 export interface GameSettings {
   showWaves: boolean;
   showConnections: boolean;
